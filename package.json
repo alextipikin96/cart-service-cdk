@@ -5,22 +5,49 @@
     "cart-service-cdk": "bin/cart-service-cdk.js"
   },
   "scripts": {
-    "build": "tsc",
+    "clean": "rm -rf dist",
+    "build": "npm run clean && tsc",
     "watch": "tsc -w",
     "test": "jest",
     "cdk": "cdk"
   },
   "devDependencies": {
-    "@types/jest": "^30",
-    "@types/node": "^24.10.1",
-    "jest": "^30",
-    "ts-jest": "^29",
-    "aws-cdk": "2.1118.0",
+    "@aws-cdk/aws-lambda-nodejs": "^1.204.0",
+    "@nestjs/testing": "^11.1.23",
+    "@types/aws-lambda": "^8.10.161",
+    "@types/aws-serverless-express": "^3.3.10",
+    "@types/express": "^5.0.6",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.12.4",
+    "@types/passport-http": "^0.3.11",
+    "@types/passport-jwt": "^4.0.1",
+    "@types/passport-local": "^1.0.38",
+    "aws-cdk-lib": "^2.257.0",
+    "constructs": "^10.6.0",
+    "jest": "^30.4.2",
+    "reflect-metadata": "^0.2.2",
+    "ts-jest": "^29.4.11",
     "ts-node": "^10.9.2",
     "typescript": "~5.9.3"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.248.0",
-    "constructs": "^10.5.0"
+    "@nestjs/common": "^11.1.23",
+    "@nestjs/config": "^4.0.4",
+    "@nestjs/core": "^11.1.23",
+    "@nestjs/jwt": "^11.0.2",
+    "@nestjs/passport": "^11.0.5",
+    "@nestjs/platform-express": "^11.1.23",
+    "@nestjs/typeorm": "^11.0.1",
+    "@vendia/serverless-express": "^4.12.6",
+    "aws-serverless-express": "^3.4.0",
+    "express": "^5.2.1",
+    "helmet": "^8.2.0",
+    "passport": "^0.7.0",
+    "passport-http": "^0.3.0",
+    "passport-jwt": "^4.0.1",
+    "passport-local": "^1.0.0",
+    "pg": "^8.21.0",
+    "rxjs": "^7.8.2",
+    "typeorm": "^1.0.0"
   }
 }
